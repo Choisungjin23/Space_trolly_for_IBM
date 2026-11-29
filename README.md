@@ -1,5 +1,9 @@
 # AI-Assisted Spacecraft Emergency Decision Support
 
+## Demo video
+
+*The Advice of Circe* demonstrates the IBM AI Builders Challenge prototype for simulating spacecraft emergencies, comparing response options, and explaining the results to human operators. [Watch on YouTube from 0:07](https://www.youtube.com/watch?v=0SdcgoQ1W7E&t=7s)
+
 **IBM AI Builders Challenge** — three phases, one pipeline.
 
 ```
